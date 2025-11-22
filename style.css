@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+
+.top-header {
+    background: #39A9B6;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-title h2 {
+    font-size: 24px;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+}
+
+.search-box button {
+    background: white;
+    border: none;
+    font-size: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.top-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+}
+
+.login-text p {
+    margin: 0;
+    font-size: 18px;
+}
+
+
+.main-nav {
+    background: black;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.main-nav a {
+    color: white;
+    margin: 0 25px;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+
+.intro {
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 24px;
+    width: 60%;
+    margin: auto;
+}
+
+.three-columns {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+.col-image img {
+    width: 350px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.col-text {
+    padding-left: 40px;
+}
+
+.col-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.col-text p {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.oval-buttons {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.oval {
+    display: inline-block;
+    padding: 20px 60px;
+    margin: 15px;
+    border-radius: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.green { background: #36C94F; }
+.blue { background: #40B7CF; }
+.purple { background: #B446D6; }
+.navy { background: #332FB8; }
+
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background: #39A9B6;
+}
+
+
+.footer-bottom {
+    background: #39A9B6;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 3px solid black;
+    font-size: 22px;
+}
+
+.icons img {
+    width: 30px;  
+    margin-right: 10px;
+}
+
+.payment img {
+    width: 50px;  
+    margin-right: 10px;
+}
